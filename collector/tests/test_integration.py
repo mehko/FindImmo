@@ -2,6 +2,9 @@
 
 import json
 
+import pytest
+
+from collector import collect
 from collector.collect import run_collect, shard_of
 from collector.config import load_departments
 from collector.models import EventType
@@ -12,6 +15,15 @@ from collector.schema import DepartmentFile, EventsFile, Manifest
 from .conftest import FakeSite, make_source
 
 BASE = "https://agence-test.example"
+
+
+@pytest.fixture(autouse=True)
+def _horloge_de_collecte(monkeypatch):
+    """Les passages de ces tests datent de nov. 2026 (`now=` de run_process) : la collecte doit lire la même
+    horloge, sinon les fiches « fraîches » deviennent périmées (refresh_days) dès que la date réelle avance."""
+    monkeypatch.setattr(collect, "now_iso", lambda: "2026-11-03T00:00:00Z")
+
+
 PATTERN = r"/annonces/vente/[^/]+/[^/]+-(?P<postal_code>\d{5})/(?P<ref>[A-Z0-9]+)$"
 
 
