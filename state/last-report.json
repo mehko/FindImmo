@@ -1,0 +1,350 @@
+{
+ "generated_at": "2026-12-05T18:10:33Z",
+ "duration_seconds": 132.1,
+ "sources_analyzed": 18,
+ "sources_ok": 14,
+ "sources_partial": 3,
+ "sources_error": 1,
+ "listings_observed": 10355,
+ "new_listings": 11,
+ "price_drops": 2,
+ "price_increases": 0,
+ "features_changed": 0,
+ "unavailable": 11,
+ "reappeared": 23,
+ "gone": 154,
+ "duplicate_groups": 145,
+ "possible_duplicates": 2828,
+ "active_listings": 10572,
+ "sources": [
+  {
+   "source_id": "act-immo",
+   "started_at": "2026-12-05T18:07:12Z",
+   "finished_at": "2026-12-05T18:08:35Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 155,
+   "refs_in_scope": 154,
+   "details_fetched": 54,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 154
+   }
+  },
+  {
+   "source_id": "asm-immobilier",
+   "started_at": "2026-12-05T18:07:17Z",
+   "finished_at": "2026-12-05T18:07:21Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 100,
+   "refs_in_scope": 65,
+   "details_fetched": 0,
+   "details_failed": 1,
+   "removed": 0,
+   "backlog": 1,
+   "errors": [
+    "aucune donnée exploitable : https://www.asm-immobilier.fr/bien/maison-de-ville-3-pieces-meuble-62-m2-courbevoie-avec-terrasse-2/ [678447 o, titre « Maison de ville 3 pièces meublé 62 m2 Courbevoie av… | ASM », JSON-LD×2]"
+   ],
+   "events": {
+    "observed": 64
+   }
+  },
+  {
+   "source_id": "citya",
+   "started_at": "2026-12-05T18:07:12Z",
+   "finished_at": "2026-12-05T18:09:19Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 18568,
+   "refs_in_scope": 1545,
+   "details_fetched": 82,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "new": 5,
+    "reappeared": 1,
+    "price_drops": 1,
+    "observed": 1545,
+    "gone": 8,
+    "unavailable": 6
+   }
+  },
+  {
+   "source_id": "hosman",
+   "started_at": "2026-12-05T18:07:21Z",
+   "finished_at": "2026-12-05T18:07:59Z",
+   "ok": true,
+   "discovery_complete": false,
+   "refs_discovered": 49,
+   "refs_in_scope": 57,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 49
+   }
+  },
+  {
+   "source_id": "impact-immo",
+   "started_at": "2026-12-05T18:07:12Z",
+   "finished_at": "2026-12-05T18:08:13Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 680,
+   "refs_in_scope": 615,
+   "details_fetched": 38,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 615,
+    "gone": 1
+   }
+  },
+  {
+   "source_id": "remax",
+   "started_at": "2026-12-05T18:07:12Z",
+   "finished_at": "2026-12-05T18:07:17Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 2943,
+   "refs_in_scope": 159,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 159,
+    "gone": 1
+   }
+  },
+  {
+   "source_id": "arthurimmo-colombes",
+   "started_at": "2026-12-05T18:07:14Z",
+   "finished_at": "2026-12-05T18:07:18Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 16,
+   "refs_in_scope": 16,
+   "details_fetched": 1,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "new": 1,
+    "observed": 16
+   }
+  },
+  {
+   "source_id": "century21-beaurepaire-colombes",
+   "started_at": "2026-12-05T18:07:08Z",
+   "finished_at": "2026-12-05T18:07:15Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 40,
+   "refs_in_scope": 40,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 40
+   }
+  },
+  {
+   "source_id": "coeuretimmobilier",
+   "started_at": "2026-12-05T18:07:17Z",
+   "finished_at": "2026-12-05T18:07:18Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 11,
+   "refs_in_scope": 8,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 8
+   }
+  },
+  {
+   "source_id": "eraimmobilier",
+   "started_at": "2026-12-05T18:07:15Z",
+   "finished_at": "2026-12-05T18:08:20Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 409,
+   "refs_in_scope": 409,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "new": 5,
+    "price_drops": 1,
+    "observed": 409,
+    "unavailable": 5,
+    "gone": 2
+   }
+  },
+  {
+   "source_id": "futurtransactions-colombes",
+   "started_at": "2026-12-05T18:07:11Z",
+   "finished_at": "2026-12-05T18:07:15Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 63,
+   "refs_in_scope": 22,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 22
+   }
+  },
+  {
+   "source_id": "gridimmo",
+   "started_at": "2026-12-05T18:07:18Z",
+   "finished_at": "2026-12-05T18:07:21Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 0,
+   "refs_in_scope": 0,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [
+    "aucune référence découverte"
+   ],
+   "events": {}
+  },
+  {
+   "source_id": "human-immobilier",
+   "started_at": "2026-12-05T18:07:08Z",
+   "finished_at": "2026-12-05T18:07:14Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 31,
+   "refs_in_scope": 22,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "reappeared": 22,
+    "observed": 22,
+    "gone": 1
+   }
+  },
+  {
+   "source_id": "immodurand",
+   "started_at": "2026-12-05T18:07:18Z",
+   "finished_at": "2026-12-05T18:07:23Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 101,
+   "refs_in_scope": 36,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 36
+   }
+  },
+  {
+   "source_id": "laforet",
+   "started_at": "2026-12-05T18:07:08Z",
+   "finished_at": "2026-12-05T18:07:28Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 27994,
+   "refs_in_scope": 7768,
+   "details_fetched": 0,
+   "details_failed": 10,
+   "removed": 0,
+   "backlog": 610,
+   "errors": [
+    "arrêt : 10 pages inexploitables consécutives",
+    "aucune donnée exploitable : https://www.laforet.com/agence-immobiliere/paris6/acheter/paris-06/appartement-1-piece-53045069 [146284 o, titre « Achat appartement PARIS - 1 pièce(s) - 10 m² - 250 000 € | Laforêt PARIS 6EME -  », JSON-LD×1]",
+    "aucune donnée exploitable : https://www.laforet.com/agence-immobiliere/paris6/acheter/paris-06/appartement-5-pieces-53029169 [149437 o, titre « Achat appartement PARIS - 5 pièce(s) - 93 m² - 1 360 000 € | Laforêt PARIS 6EME  », JSON-LD×1]",
+    "aucune donnée exploitable : https://www.laforet.com/agence-immobiliere/paris6/acheter/paris-14/appartement-2-pieces-53017921 [151431 o, titre « Achat appartement PARIS - 2 pièce(s) - 39 m² - 588 000 € | Laforêt PARIS 6EME -  », JSON-LD×1]",
+    "aucune donnée exploitable : https://www.laforet.com/agence-immobiliere/le-touquet-paris-plage/acheter/montreuil/maison-5-pieces-53017465 [143244 o, titre « Achat maison MONTREUIL SUR MER - 5 pièce(s) - 97 m² - 246 000 € | Laforêt LE TOU », JSON-LD×1]"
+   ],
+   "events": {
+    "observed": 7158,
+    "gone": 141
+   }
+  },
+  {
+   "source_id": "lesagentsdelimmobilier",
+   "started_at": "2026-12-05T18:07:15Z",
+   "finished_at": "2026-12-05T18:07:17Z",
+   "ok": false,
+   "discovery_complete": false,
+   "refs_discovered": 0,
+   "refs_in_scope": 0,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [
+    "découverte : FetchError: erreur HTTP (404) : https://www.lesagentsdelimmobilier.com/wp-sitemap-posts-property-1.xml"
+   ],
+   "events": {}
+  },
+  {
+   "source_id": "louzi-immobilier",
+   "started_at": "2026-12-05T18:07:21Z",
+   "finished_at": "2026-12-05T18:07:28Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 38,
+   "refs_in_scope": 38,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 38
+   }
+  },
+  {
+   "source_id": "nciplus",
+   "started_at": "2026-12-05T18:07:08Z",
+   "finished_at": "2026-12-05T18:07:11Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 20,
+   "refs_in_scope": 20,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 20
+   }
+  }
+ ]
+}
