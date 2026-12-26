@@ -1,0 +1,343 @@
+{
+ "generated_at": "2026-12-26T10:19:46Z",
+ "duration_seconds": 345.4,
+ "sources_analyzed": 18,
+ "sources_ok": 14,
+ "sources_partial": 3,
+ "sources_error": 1,
+ "listings_observed": 10742,
+ "new_listings": 0,
+ "price_drops": 0,
+ "price_increases": 0,
+ "features_changed": 0,
+ "unavailable": 3,
+ "reappeared": 4,
+ "gone": 147,
+ "duplicate_groups": 140,
+ "possible_duplicates": 2788,
+ "active_listings": 10959,
+ "sources": [
+  {
+   "source_id": "act-immo",
+   "started_at": "2026-12-26T10:13:35Z",
+   "finished_at": "2026-12-26T10:16:07Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 152,
+   "refs_in_scope": 151,
+   "details_fetched": 100,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 151
+   }
+  },
+  {
+   "source_id": "asm-immobilier",
+   "started_at": "2026-12-26T10:14:11Z",
+   "finished_at": "2026-12-26T10:14:17Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 101,
+   "refs_in_scope": 95,
+   "details_fetched": 0,
+   "details_failed": 1,
+   "removed": 0,
+   "backlog": 1,
+   "errors": [
+    "aucune donnée exploitable : https://www.asm-immobilier.fr/bien/maison-de-ville-3-pieces-meuble-62-m2-courbevoie-avec-terrasse-2/ [680141 o, titre « Maison de ville 3 pièces meublé 62 m2 Courbevoie av… | ASM », JSON-LD×2]"
+   ],
+   "events": {
+    "observed": 94
+   }
+  },
+  {
+   "source_id": "citya",
+   "started_at": "2026-12-26T10:13:35Z",
+   "finished_at": "2026-12-26T10:19:15Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 19043,
+   "refs_in_scope": 1587,
+   "details_fetched": 223,
+   "details_failed": 1,
+   "removed": 0,
+   "backlog": 1,
+   "errors": [
+    "aucune donnée exploitable : https://www.citya.com/annonces/vente/parking/six-fours-les-plages-83140/TPAR107221 [312313 o, titre « Parking à vendre - Six-Fours-les-Plages (83) - Viager 9 000€ | Citya Immobilier », JSON-LD×0]"
+   ],
+   "events": {
+    "observed": 1586,
+    "gone": 3
+   }
+  },
+  {
+   "source_id": "hosman",
+   "started_at": "2026-12-26T10:14:17Z",
+   "finished_at": "2026-12-26T10:14:55Z",
+   "ok": true,
+   "discovery_complete": false,
+   "refs_discovered": 31,
+   "refs_in_scope": 39,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 31
+   }
+  },
+  {
+   "source_id": "impact-immo",
+   "started_at": "2026-12-26T10:13:35Z",
+   "finished_at": "2026-12-26T10:16:09Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 680,
+   "refs_in_scope": 618,
+   "details_fetched": 100,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 618
+   }
+  },
+  {
+   "source_id": "remax",
+   "started_at": "2026-12-26T10:13:35Z",
+   "finished_at": "2026-12-26T10:14:11Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 2889,
+   "refs_in_scope": 148,
+   "details_fetched": 15,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 148
+   }
+  },
+  {
+   "source_id": "arthurimmo-colombes",
+   "started_at": "2026-12-26T10:13:36Z",
+   "finished_at": "2026-12-26T10:13:38Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 15,
+   "refs_in_scope": 15,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 15
+   }
+  },
+  {
+   "source_id": "century21-beaurepaire-colombes",
+   "started_at": "2026-12-26T10:13:31Z",
+   "finished_at": "2026-12-26T10:13:39Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 37,
+   "refs_in_scope": 37,
+   "details_fetched": 1,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 37
+   }
+  },
+  {
+   "source_id": "coeuretimmobilier",
+   "started_at": "2026-12-26T10:13:39Z",
+   "finished_at": "2026-12-26T10:13:41Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 10,
+   "refs_in_scope": 7,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 7
+   }
+  },
+  {
+   "source_id": "eraimmobilier",
+   "started_at": "2026-12-26T10:13:39Z",
+   "finished_at": "2026-12-26T10:17:29Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 418,
+   "refs_in_scope": 418,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "reappeared": 2,
+    "observed": 418,
+    "unavailable": 1
+   }
+  },
+  {
+   "source_id": "futurtransactions-colombes",
+   "started_at": "2026-12-26T10:13:36Z",
+   "finished_at": "2026-12-26T10:13:39Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 52,
+   "refs_in_scope": 22,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 22
+   }
+  },
+  {
+   "source_id": "gridimmo",
+   "started_at": "2026-12-26T10:13:41Z",
+   "finished_at": "2026-12-26T10:13:42Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 37,
+   "refs_in_scope": 37,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 37
+   }
+  },
+  {
+   "source_id": "human-immobilier",
+   "started_at": "2026-12-26T10:13:31Z",
+   "finished_at": "2026-12-26T10:13:36Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 28,
+   "refs_in_scope": 20,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 20
+   }
+  },
+  {
+   "source_id": "immodurand",
+   "started_at": "2026-12-26T10:13:40Z",
+   "finished_at": "2026-12-26T10:13:51Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 96,
+   "refs_in_scope": 30,
+   "details_fetched": 1,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 30
+   }
+  },
+  {
+   "source_id": "laforet",
+   "started_at": "2026-12-26T10:13:31Z",
+   "finished_at": "2026-12-26T10:13:48Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 27686,
+   "refs_in_scope": 7497,
+   "details_fetched": 0,
+   "details_failed": 10,
+   "removed": 0,
+   "backlog": 27,
+   "errors": [
+    "arrêt : 10 pages inexploitables consécutives",
+    "aucune donnée exploitable : https://www.laforet.com/agence-immobiliere/paris-9-saint-georges/acheter/paris-09/appartement-5-pieces-53077850 [136369 o, titre « Achat appartement PARIS - 5 pièce(s) - 87 m² - 945 000 € | Laforêt PARIS 9EME -  », JSON-LD×1]",
+    "aucune donnée exploitable : https://www.laforet.com/agence-immobiliere/paris-9-saint-georges/acheter/paris-09/appartement-3-pieces-53077847 [130608 o, titre « Achat appartement PARIS - 3 pièce(s) - 59 m² - 640 000 € | Laforêt PARIS 9EME -  », JSON-LD×1]",
+    "aucune donnée exploitable : https://www.laforet.com/agence-immobiliere/paris-9-saint-georges/acheter/paris-09/appartement-1-piece-53069052 [132195 o, titre « Achat appartement PARIS - 1 pièce(s) - 13 m² - 140 000 € | Laforêt PARIS 9EME -  », JSON-LD×1]",
+    "aucune donnée exploitable : https://www.laforet.com/agence-immobiliere/paris6/acheter/paris-06/appartement-1-piece-53069018 [142824 o, titre « Achat appartement PARIS - 1 pièce(s) - 6 m² - 100 000 € | Laforêt PARIS 6EME - L », JSON-LD×1]"
+   ],
+   "events": {
+    "observed": 7470,
+    "reappeared": 2,
+    "gone": 144,
+    "unavailable": 2
+   }
+  },
+  {
+   "source_id": "lesagentsdelimmobilier",
+   "started_at": "2026-12-26T10:13:38Z",
+   "finished_at": "2026-12-26T10:13:40Z",
+   "ok": false,
+   "discovery_complete": false,
+   "refs_discovered": 0,
+   "refs_in_scope": 0,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [
+    "découverte : FetchError: erreur HTTP (404) : https://www.lesagentsdelimmobilier.com/wp-sitemap-posts-property-1.xml"
+   ],
+   "events": {}
+  },
+  {
+   "source_id": "louzi-immobilier",
+   "started_at": "2026-12-26T10:13:42Z",
+   "finished_at": "2026-12-26T10:13:50Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 38,
+   "refs_in_scope": 38,
+   "details_fetched": 0,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 38
+   }
+  },
+  {
+   "source_id": "nciplus",
+   "started_at": "2026-12-26T10:13:31Z",
+   "finished_at": "2026-12-26T10:13:36Z",
+   "ok": true,
+   "discovery_complete": true,
+   "refs_discovered": 20,
+   "refs_in_scope": 20,
+   "details_fetched": 1,
+   "details_failed": 0,
+   "removed": 0,
+   "backlog": 0,
+   "errors": [],
+   "events": {
+    "observed": 20
+   }
+  }
+ ]
+}
